@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: candle-aggregation-service-test
+
+logging:
+  level:
+    root: WARN
+    com.example.candleaggregation: DEBUG
